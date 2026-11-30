@@ -1,5 +1,4 @@
-
-    <img src="https://placehold.co/800x300?text=Etablissements+Riyad"
+ <img src="https://placehold.co/800x300?text=Etablissements+Riyad"
          alt="Présentation des établissements" width="600">
 
     <h2>Présentation de l'établissement</h2>
