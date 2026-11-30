@@ -1,4 +1,3 @@
-<h1>Bienvenue aux Établissements Riyad</h1>
 
     <img src="https://placehold.co/800x300?text=Etablissements+Riyad"
          alt="Présentation des établissements" width="600">
