@@ -8,11 +8,8 @@
         d'apprentissage et de développement où les élèves
         peuvent acquérir de nouvelles connaissances, développer
         leurs compétences et préparer leur avenir.  </p>
-        situé à Aïn Chock, dans la ville de Casablanca, au Maroc.
-
-    <h2>Le collège Riyad</h2>
-
-    <img src="https://placehold.co/600x300?text=College+Riyad"
+        situé à Aïn Chock, dans la ville de Casablanca, au Maroc.                                                                                                                      <h2>Le collège Riyad</h2>
+ <img src="https://placehold.co/600x300?text=College+Riyad"
          alt="Collège Riyad" width="500">
     <p>
         Le collège constitue une étape importante dans la vie
