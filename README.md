@@ -7,7 +7,6 @@
 
     <p>
         Les Établissements Riyad sont un établissement scolaire
-        situé à Aïn Chock, dans la ville de Casablanca, au Maroc.
         Ils comprennent le collège et le lycée et accueillent
         les élèves durant différentes étapes de leur parcours
         scolaire. L'établissement représente un espace
@@ -15,6 +14,7 @@
         peuvent acquérir de nouvelles connaissances, développer
         leurs compétences et préparer leur avenir.
     </p>
+        situé à Aïn Chock, dans la ville de Casablanca, au Maroc.
 
     <h2>Le collège Riyad</h2>
 
