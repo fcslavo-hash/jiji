@@ -10,68 +10,54 @@
         leurs compétences et préparer leur avenir.  </p>
         situé à Aïn Chock, dans la ville de Casablanca, au Maroc.                                                                                                                      <h2>Le collège Riyad</h2>
  <img src="https://placehold.co/600x300?text=College+Riyad"
-         alt="Collège Riyad" width="500">
-    <p>
-        Le collège constitue une étape importante dans la vie
+         alt="Collège Riyad" width="500">                                                                                                                                                  <p> Le collège constitue une étape importante dans la vie
         scolaire des élèves. Durant cette période, ils étudient
         plusieurs matières comme les mathématiques, les sciences,
         le français, l'arabe et l'histoire-géographie. Ils
         apprennent également à devenir plus autonomes, à organiser
         leur travail et à participer activement en classe.
         Cette étape leur permet de renforcer leurs connaissances
-        et de se préparer progressivement au lycée.
-    </p>
-    <h2>Le lycée Riyad</h2>
-
-    <img src="https://placehold.co/600x300?text=Lycee+Riyad"
+        et de se préparer progressivement au lycée. </p>
+    <h2>Le lycée Riyad</h2>                                                                                                                                                              <img src="https://placehold.co/600x300?text=Lycee+Riyad"
          alt="Lycée Riyad" width="500">
-    <p>
-        Le lycée représente une nouvelle étape dans le parcours
+    <p> Le lycée représente une nouvelle étape dans le parcours
         éducatif. Les élèves approfondissent leurs connaissances
         et développent leurs capacités dans différentes matières.
         Ils commencent également à réfléchir à leur orientation
         scolaire et professionnelle. Cette période leur permet
         de mieux définir leurs objectifs, de préparer les examens
         et de réfléchir aux études qu'ils souhaitent poursuivre
-        après le baccalauréat.
-    </p>
+        après le baccalauréat. </p>
     <h2>Organisation de l'établissement</h2>
-    <img src="https://placehold.co/600x300?text=Organisation+scolaire"
-         alt="Organisation scolaire" width="500">
+    <img src="https://placehold.co/600x300?text=Organisation+scolaire"                                                                                                        alt="Organisation scolaire" width="500">
     <h3>Organisation des cours</h3>
-    <p>
-        Les cours sont organisés selon un emploi du temps qui
+    <p> Les cours sont organisés selon un emploi du temps qui
         permet aux élèves de suivre plusieurs matières pendant
         la semaine. Chaque matière contribue à leur formation
         intellectuelle et à leur développement personnel.
         Les horaires, les pauses et les différentes séances
         permettent d'organiser la journée scolaire et de
-        faciliter l'apprentissage.
-    </p>
+        faciliter l'apprentissage. </p>
     <h3>Le rôle des enseignants</h3>
-    <p>
-        Les enseignants jouent un rôle essentiel dans la
+    <p> Les enseignants jouent un rôle essentiel dans la
         formation des élèves. Ils expliquent les leçons,
         proposent des exercices, corrigent les erreurs et
         accompagnent les élèves dans leurs difficultés.
         Grâce à leurs conseils et à leur expérience, ils
         contribuent à améliorer les connaissances et à
-        encourager la réussite scolaire.
-    </p>
+        encourager la réussite scolaire.  </p>
     <h2>Les activités scolaires</h2>
     <img src="https://placehold.co/600x300?text=Activites+scolaires"
          alt="Activités scolaires" width="500">
     <h3>Les activités sportives</h3>
-    <p>
-        Les activités sportives occupent une place importante
+    <p>  Les activités sportives occupent une place importante
         dans la vie scolaire. Elles permettent aux élèves de
         pratiquer différentes disciplines, de développer leur
         esprit d'équipe et d'apprendre le respect des règles.
         Le sport encourage également la coopération, la
         discipline et la confiance en soi. Il offre aux élèves
         l'occasion de partager des moments agréables avec
-        leurs camarades.
-    </p>
+        leurs camarades. </p>
     <h3>Les activités culturelles</h3>
     <p>
         Les activités culturelles permettent aux élèves de
