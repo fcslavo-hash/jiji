@@ -1,8 +1,6 @@
  <img src="https://placehold.co/800x300?text=Etablissements+Riyad"
          alt="Présentation des établissements" width="600">
-
     <h2>Présentation de l'établissement</h2>
-
     <p>
         Les Établissements Riyad sont un établissement scolaire
         Ils comprennent le collège et le lycée et accueillent
@@ -18,7 +16,6 @@
 
     <img src="https://placehold.co/600x300?text=College+Riyad"
          alt="Collège Riyad" width="500">
-
     <p>
         Le collège constitue une étape importante dans la vie
         scolaire des élèves. Durant cette période, ils étudient
@@ -29,12 +26,10 @@
         Cette étape leur permet de renforcer leurs connaissances
         et de se préparer progressivement au lycée.
     </p>
-
     <h2>Le lycée Riyad</h2>
 
     <img src="https://placehold.co/600x300?text=Lycee+Riyad"
          alt="Lycée Riyad" width="500">
-
     <p>
         Le lycée représente une nouvelle étape dans le parcours
         éducatif. Les élèves approfondissent leurs connaissances
@@ -45,14 +40,10 @@
         et de réfléchir aux études qu'ils souhaitent poursuivre
         après le baccalauréat.
     </p>
-
     <h2>Organisation de l'établissement</h2>
-
     <img src="https://placehold.co/600x300?text=Organisation+scolaire"
          alt="Organisation scolaire" width="500">
-
     <h3>Organisation des cours</h3>
-
     <p>
         Les cours sont organisés selon un emploi du temps qui
         permet aux élèves de suivre plusieurs matières pendant
@@ -62,9 +53,7 @@
         permettent d'organiser la journée scolaire et de
         faciliter l'apprentissage.
     </p>
-
     <h3>Le rôle des enseignants</h3>
-
     <p>
         Les enseignants jouent un rôle essentiel dans la
         formation des élèves. Ils expliquent les leçons,
@@ -74,14 +63,10 @@
         contribuent à améliorer les connaissances et à
         encourager la réussite scolaire.
     </p>
-
     <h2>Les activités scolaires</h2>
-
     <img src="https://placehold.co/600x300?text=Activites+scolaires"
          alt="Activités scolaires" width="500">
-
     <h3>Les activités sportives</h3>
-
     <p>
         Les activités sportives occupent une place importante
         dans la vie scolaire. Elles permettent aux élèves de
@@ -92,9 +77,7 @@
         l'occasion de partager des moments agréables avec
         leurs camarades.
     </p>
-
     <h3>Les activités culturelles</h3>
-
     <p>
         Les activités culturelles permettent aux élèves de
         découvrir de nouveaux domaines et d'enrichir leur
@@ -104,9 +87,7 @@
         leur créativité, leur imagination et leur capacité
         à s'exprimer devant les autres.
     </p>
-
     <h3>Les activités éducatives</h3>
-
     <p>
         Les activités éducatives complètent les apprentissages
         réalisés en classe. Elles donnent aux élèves l'occasion
@@ -116,18 +97,14 @@
         Elles rendent également l'apprentissage plus intéressant
         et plus participatif.
     </p>
-
     <h2>Localisation</h2>
-
     <p>
         Les Établissements Riyad se trouvent dans le quartier
         d'Aïn Chock, à Casablanca, au Maroc. Leur localisation
         permet de les situer parmi les établissements scolaires
         de la ville.
     </p>
-
     <h2>Conclusion</h2>
-
     <p>
         Les Établissements Riyad représentent un cadre scolaire
         consacré à l'apprentissage et à la formation des élèves.
@@ -135,6 +112,5 @@
         et les différentes activités, les élèves poursuivent
         leur parcours éducatif et préparent leur avenir.
     </p>
-
 </body>
 </html>
